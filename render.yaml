@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: portfolio-web
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .

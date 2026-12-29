@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prasanth L — Bio Medical Engineering Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Allura&family=Inter:wght@300;400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Fixed Scroll Animation Background -->
+  <canvas id="scroll-canvas" aria-hidden="true"></canvas>
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scroll-progress-bar"></div>
+  </div>
+
+  <!-- Fixed Site Navigation Bar -->
+  <header class="site-header">
+    <a href="index.html" class="top-role">
+      <span class="accent-text">BIO MEDICAL ENGINEERING (UG)</span>
+      <span>IOT &amp; HEALTHCARE TECH</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="#cover" class="is-active">HOME</a>
+      <a href="projects.html">PROJECTS</a>
+      <a href="#about">EXPERIENCE</a>
+      <a href="#story-stats">STORY</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+    <a href="#contact" class="availability-pill">
+      <span>OPEN FOR OPPORTUNITIES</span>
+      <svg class="sparkle-icon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 1L14.5 9.5L23 12L14.5 14.5L12 23L9.5 14.5L1 12L9.5 9.5L12 1Z" />
+      </svg>
+    </a>
+  </header>
+
+  <!-- Portfolio Content Overlaid on Scroll Animation -->
+  <main class="portfolio-overlay">
+    <!-- SECTION 0: OPENING PORTFOLIO COVER -->
+    <section class="section cover-section" id="cover">
+      <div class="cover-inner reveal">
+        <p class="cover-byline">
+          <span class="cover-first">Prasanth</span>
+          <span class="cover-last">L</span>
+        </p>
+        <p class="cover-wordmark" aria-label="portfolio">portfolio</p>
+      </div>
+    </section>
+
+    <!-- SECTION 1: HERO -->
+    <section class="section hero-section" id="hero">
+      <div class="hero-grid">
+        <div class="hero-left reveal">
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1 class="hero-name">
+            PRASANTH<br />L
+          </h1>
+          <p class="hero-subtitle">
+            BIOMEDICAL ENGINEERING<br />UNDERGRADUATE
+          </p>
+          <p class="hero-bio">
+            Biomedical Engineering undergraduate with hands-on experience in
+            medical devices, biomedical instrumentation, IoT-based healthcare
+            systems, embedded systems, clinical engineering, preventive
+            maintenance, calibration, sensor interfacing, Python, SQL, Arduino,
+            ESP32, data analysis, and healthcare technology.
+          </p>
+          <div class="hero-location">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <circle cx="12" cy="12" r="9.5" />
+              <ellipse cx="12" cy="12" rx="4" ry="9.5" />
+              <path d="M2.5 12h19" />
+            </svg>
+            <span>COIMBATORE, TAMIL NADU</span>
+          </div>
+        </div>
+
+        <div class="hero-center-spacer" aria-hidden="true"></div>
+
+        <div class="hero-right reveal">
+          <div class="hero-tagline-row">
+            <span class="sparkle-circle" aria-hidden="true">
+              <svg class="sparkle-icon white" viewBox="0 0 24 24">
+                <path d="M12 1L14.5 9.5L23 12L14.5 14.5L12 23L9.5 14.5L1 12L9.5 9.5L12 1Z" />
+              </svg>
+            </span>
+            <p class="hero-tagline">
+              Biomedical product<br />
+              development &amp; smart<br />
+              healthcare solutions.
+            </p>
+          </div>
+
+          <div class="stats-list">
+            <div class="stat-item">
+              <span class="stat-number">03</span>
+              <span class="stat-label">CLINICAL &amp; INDUSTRY<br />INTERNSHIPS</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">05</span>
+              <span class="stat-label">ENGINEERING &amp; DATA<br />PROJECTS</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">06</span>
+              <span class="stat-label">CERTIFICATES<br />EARNED</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: SELECTED PROJECTS -->
+    <section class="section projects-section" id="projects">
+      <div class="section-header reveal">
+        <h2 class="section-title">SELECTED PROJECTS</h2>
+        <a href="projects.html" class="view-all-link">
+          <span>VIEW ALL PROJECTS</span>
+          <span class="arrow-long" aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card reveal">
+          <div class="project-preview">
+            <div class="preview-top-meta">
+              <span>1ST YEAR PROJECT</span>
+              <span>ESP32 · IOT</span>
+            </div>
+            <div class="preview-body">
+              <div class="preview-kicker">SMART GLOVES</div>
+              <div class="preview-sub">FOR HEALTHCARE</div>
+              <p class="preview-summary">
+                IoT-enabled smart glove using ESP32 and embedded sensors for
+                real-time hand movement, wireless physiological monitoring, and
+                neurological rehabilitation analysis.
+              </p>
+            </div>
+          </div>
+          <div class="project-footer">
+            <span class="project-index">01</span>
+            <div class="project-info">
+              <h3 class="project-name">SMART GLOVES FOR HEALTHCARE</h3>
+              <p class="project-type">IOT &amp; EMBEDDED SENSORS</p>
+            </div>
+            <span class="project-arrow" aria-hidden="true">&rarr;</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-preview">
+            <div class="preview-top-meta">
+              <span>2ND YEAR PROJECT</span>
+              <span>PATIENT MONITORING</span>
+            </div>
+            <div class="preview-body">
+              <div class="preview-kicker">SMART HEALTHCARE</div>
+              <div class="preview-sub">PERSONALIZED SYSTEM</div>
+              <p class="preview-summary">
+                Scalable IoT-based healthcare monitoring system to collect,
+                process, and analyze patient vitals for personalized health
+                recommendations and clinical decisions.
+              </p>
+            </div>
+          </div>
+          <div class="project-footer">
+            <span class="project-index">02</span>
+            <div class="project-info">
+              <h3 class="project-name">PERSONALIZED HEALTHCARE SYSTEM</h3>
+              <p class="project-type">REAL-TIME HEALTH ANALYTICS</p>
+            </div>
+            <span class="project-arrow" aria-hidden="true">&rarr;</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-preview">
+            <div class="preview-top-meta">
+              <span>3RD YEAR PROJECT</span>
+              <span>ESP32 · SENSORS</span>
+            </div>
+            <div class="preview-body">
+              <div class="preview-kicker">WATER SAFETY KIT</div>
+              <div class="preview-sub">MULTIPARAMETER IOT</div>
+              <p class="preview-summary">
+                Portable ESP32 water quality monitoring system for real-time pH
+                and turbidity analysis across healthcare facilities, labs, and
+                community water safety checks.
+              </p>
+            </div>
+          </div>
+          <div class="project-footer">
+            <span class="project-index">03</span>
+            <div class="project-info">
+              <h3 class="project-name">MULTIPARAMETER WATER SAFETY KIT</h3>
+              <p class="project-type">PORTABLE IOT DIAGNOSTICS</p>
+            </div>
+            <span class="project-arrow" aria-hidden="true">&rarr;</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-preview">
+            <div class="preview-top-meta">
+              <span>04/2026</span>
+              <span>MICROSOFT EXCEL</span>
+            </div>
+            <div class="preview-body">
+              <div class="preview-kicker">FIFA PLAYER</div>
+              <div class="preview-sub">ANALYSIS DASHBOARD</div>
+              <p class="preview-summary">
+                Interactive Excel dashboard with Pivot Tables, Pivot Charts, KPI
+                Cards, and Slicers visualizing player distribution, market value,
+                age trends, and nationality stats.
+              </p>
+            </div>
+          </div>
+          <div class="project-footer">
+            <span class="project-index">04</span>
+            <div class="project-info">
+              <h3 class="project-name">FIFA PLAYER ANALYSIS DASHBOARD</h3>
+              <p class="project-type">DATA VISUALIZATION · EXCEL</p>
+            </div>
+            <span class="project-arrow" aria-hidden="true">&rarr;</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-preview">
+            <div class="preview-top-meta">
+              <span>05/2026</span>
+              <span>MICROSOFT EXCEL</span>
+            </div>
+            <div class="preview-body">
+              <div class="preview-kicker">BANK LOAN</div>
+              <div class="preview-sub">ANALYSIS DASHBOARD</div>
+              <p class="preview-summary">
+                Interactive Excel dashboard analyzing customer demographics, loan
+                approvals, income distribution, and banking trends using Pivot
+                Tables, KPI Cards, Slicers, and Data Cleaning.
+              </p>
+            </div>
+          </div>
+          <div class="project-footer">
+            <span class="project-index">05</span>
+            <div class="project-info">
+              <h3 class="project-name">BANK LOAN ANALYSIS DASHBOARD</h3>
+              <p class="project-type">BUSINESS INSIGHTS · EXCEL</p>
+            </div>
+            <span class="project-arrow" aria-hidden="true">&rarr;</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 3: EDUCATION & SKILLS + EXPERIENCE + CERTIFICATES -->
+    <section class="section resume-section" id="about">
+      <div class="resume-grid">
+        <!-- Column 1: Education, Skills & Languages -->
+        <div class="resume-col reveal">
+          <h2 class="section-title">EDUCATION &amp; SKILLS</h2>
+
+          <div class="subsection-block">
+            <h3 class="subsection-label">EDUCATION</h3>
+            <div class="edu-item">
+              <div class="edu-row">
+                <span class="edu-degree">BE. Bio Medical Engineering</span>
+                <span class="edu-year">2023 – 2027</span>
+              </div>
+              <p class="edu-school">Dr. NGP Institute of Technology · Coimbatore · CGPA: 7.79</p>
+            </div>
+            <div class="edu-item">
+              <div class="edu-row">
+                <span class="edu-degree">Higher Secondary Certificate (HSC)</span>
+                <span class="edu-year">2022 – 2023</span>
+              </div>
+              <p class="edu-school">Infant Jesus Matriculation Higher Secondary School · Devakottai · 82%</p>
+            </div>
+            <div class="edu-item">
+              <div class="edu-row">
+                <span class="edu-degree">Secondary School Leaving Certificate (SSLC)</span>
+                <span class="edu-year">2020 – 2021</span>
+              </div>
+              <p class="edu-school">Infant Jesus Matriculation Higher Secondary School · Devakottai</p>
+            </div>
+          </div>
+
+          <div class="subsection-block skills-block">
+            <h3 class="subsection-label">TECHNICAL SKILLS</h3>
+            <ul class="skills-grid">
+              <li class="skill-tag">PYTHON (BASIC)</li>
+              <li class="skill-tag">C (BASIC)</li>
+              <li class="skill-tag">SQL (BASIC)</li>
+              <li class="skill-tag">MATLAB</li>
+              <li class="skill-tag">MICROSOFT EXCEL</li>
+              <li class="skill-tag">ARDUINO IDE</li>
+              <li class="skill-tag">ESP32 &amp; IOT</li>
+              <li class="skill-tag">BIOMEDICAL INSTRUMENTATION</li>
+              <li class="skill-tag">MEDICAL DEVICE MAINTENANCE</li>
+              <li class="skill-tag">CALIBRATION &amp; TROUBLESHOOTING</li>
+              <li class="skill-tag">DATA ANALYSIS &amp; VISUALIZATION</li>
+              <li class="skill-tag">3D PRINTING</li>
+              <li class="skill-tag">GIT &amp; GITHUB</li>
+            </ul>
+          </div>
+
+          <div class="subsection-block">
+            <h3 class="subsection-label">LANGUAGES</h3>
+            <ul class="skills-grid">
+              <li class="skill-tag">TAMIL</li>
+              <li class="skill-tag">ENGLISH</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Column 2: Professional Experience -->
+        <div class="resume-col process-col reveal">
+          <h2 class="section-title">EXPERIENCE</h2>
+
+          <ol class="process-list">
+            <li class="process-item">
+              <span class="process-num">01</span>
+              <span class="process-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M12 4v16M4 12h16" />
+                </svg>
+              </span>
+              <div class="process-copy">
+                <h3 class="process-title">KMCH HOSPITAL — HOSPITAL INTERN</h3>
+                <p class="exp-meta">06/2026 | Coimbatore</p>
+                <p class="process-desc">
+                  Completed a 7-day internship in the Biomedical Engineering
+                  Department; observed installation, calibration, maintenance,
+                  troubleshooting, preventive maintenance, and hospital safety
+                  protocols across clinical departments.
+                </p>
+              </div>
+            </li>
+
+            <li class="process-item">
+              <span class="process-num">02</span>
+              <span class="process-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M3 12h4l2.5-6 4 12 2.5-6H21" />
+                </svg>
+              </span>
+              <div class="process-copy">
+                <h3 class="process-title">K.R. HOSPITAL — HOSPITAL TRAINING</h3>
+                <p class="exp-meta">01/2026 | Coimbatore, Tamil Nadu</p>
+                <p class="process-desc">
+                  Trained across ICU, OT, Radiology, Cardiology, Oncology,
+                  Emergency, and Neonatal Care on operation, calibration, and
+                  preventive maintenance of ventilators, ECG, patient monitors,
+                  infusion pumps, CT/X-ray systems, and defibrillators.
+                </p>
+              </div>
+            </li>
+
+            <li class="process-item">
+              <span class="process-num">03</span>
+              <span class="process-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <rect x="4" y="4" width="16" height="16" rx="2" />
+                  <path d="M9 9h6v6H9z" />
+                </svg>
+              </span>
+              <div class="process-copy">
+                <h3 class="process-title">MEDSBY BIOENGINEERING &amp; SOLUTIONS</h3>
+                <p class="exp-meta">06/2025 | Coimbatore, Tamil Nadu · Biomedical Engineering Intern</p>
+                <p class="process-desc">
+                  Assisted multidisciplinary teams in biomedical device design
+                  and development, supported rapid prototyping via 3D printing,
+                  participated in prototype testing and validation, and
+                  contributed to technical documentation.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <!-- Column 3: Certificates & Signature Card -->
+        <aside class="quote-card reveal">
+          <div class="quote-mark" aria-hidden="true">&ldquo;</div>
+          <h3 class="subsection-label cert-heading">CERTIFICATES</h3>
+          <ul class="cert-list">
+            <li>NPTEL – Nanobiophotonics: Touching Our Daily Life</li>
+            <li>MATLAB Onramp Certification</li>
+            <li>Biopython Training – IIT Bombay</li>
+            <li>Hospital Training – K.R. Hospital</li>
+            <li>Internship Training – Medsby Bioengineering &amp; Solutions</li>
+            <li>be10x-AI Tools Workshop</li>
+          </ul>
+          <p class="quote-signature">Prasanth L</p>
+          <div class="quote-footer">
+            <p>
+              ENGINEERING<br />
+              INNOVATIVE HEALTHCARE<br />
+              SOLUTIONS.
+            </p>
+            <svg class="sparkle-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 1L14.5 9.5L23 12L14.5 14.5L12 23L9.5 14.5L1 12L9.5 9.5L12 1Z" />
+            </svg>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SECTION 4A: EDITORIAL FEATURE 01 -->
+    <section class="section feature-showcase-section" id="focus-feature">
+      <div class="feature-top-nav reveal">
+        <div class="feature-tags">
+          <span class="feature-pill">BIOMEDICAL</span>
+          <span class="feature-tag-item">IOT SYSTEMS</span>
+          <span class="feature-tag-item">DATA ANALYTICS</span>
+        </div>
+        <p class="feature-credit">Focus by. <strong>Prasanth L</strong></p>
+      </div>
+
+      <div class="feature-stage reveal">
+        <div class="feature-card">
+          <span class="feature-num" aria-hidden="true">01</span>
+          <p class="feature-copy">
+            Clinical engineering &amp; hospital training across ICU, Operation
+            Theatre, Radiology, Cardiology, Oncology, Emergency, and Neonatal
+            Care at KMCH Hospital &amp; K.R. Hospital — alongside biomedical
+            device design, 3D printing rapid prototyping, and validation at
+            Medsby Bioengineering &amp; Solutions.
+          </p>
+          <h2 class="feature-title">
+            Clinical &amp;<br />Biomedical
+          </h2>
+        </div>
+      </div>
+
+      <div class="feature-dashed-rule" aria-hidden="true"></div>
+    </section>
+
+    <!-- SECTION 4B: EDITORIAL PILLARS 02 & 03 -->
+    <section class="section pillars-showcase-section" id="focus-pillars">
+      <div class="pillars-wrapper reveal">
+        <button
+          type="button"
+          class="pillar-nav-btn pillar-prev"
+          id="pillar-prev"
+          aria-label="Highlight previous focus area"
+        >
+          &lsaquo;
+        </button>
+
+        <div class="pillars-grid">
+          <article class="pillar-card is-active" data-pillar="0">
+            <div class="pillar-frame">
+              <p class="pillar-copy">
+                ESP32 smart gloves for neurological rehabilitation, personalized
+                IoT patient health monitoring systems, and portable
+                multiparameter pH &amp; turbidity water safety kits with
+                real-time sensor acquisition.
+              </p>
+              <span class="pillar-num" aria-hidden="true">02</span>
+            </div>
+            <div class="pillar-caption">
+              <span>IoT Healthcare Systems</span>
+            </div>
+          </article>
+
+          <article class="pillar-card" data-pillar="1">
+            <div class="pillar-frame">
+              <p class="pillar-copy">
+                Interactive Microsoft Excel dashboards using Pivot Tables, Pivot
+                Charts, KPI Cards, and Slicers (FIFA Player &amp; Bank Loan
+                Analytics), supported by Python, SQL, MATLAB, and Data Cleaning.
+              </p>
+              <span class="pillar-num" aria-hidden="true">03</span>
+            </div>
+            <div class="pillar-caption">
+              <span>Data &amp; Clinical Analytics</span>
+            </div>
+          </article>
+        </div>
+
+        <button
+          type="button"
+          class="pillar-nav-btn pillar-next"
+          id="pillar-next"
+          aria-label="Highlight next focus area"
+        >
+          &rsaquo;
+        </button>
+      </div>
+    </section>
+
+    <!-- SECTION 5 (LAST-2, PART 1): STORY & STATS -->
+    <section class="section story-stats-section" id="story-stats">
+      <div class="story-topbar reveal">
+        <nav class="story-micro-nav" aria-label="Section quick links">
+          <a href="#hero">HOME</a>
+          <a href="projects.html">PROJECTS</a>
+          <a href="#about">EXPERIENCE</a>
+          <a href="#story-stats" class="is-active">STORY</a>
+        </nav>
+        <a href="#contact" class="story-pill-btn">GET IN TOUCH</a>
+      </div>
+
+      <div class="story-main-grid">
+        <div class="story-text-col reveal">
+          <h2 class="story-heading">STORY</h2>
+          <p class="story-paragraph">
+            Pursuing a B.E. in Bio Medical Engineering at Dr. NGP Institute of
+            Technology, Coimbatore (CGPA: 7.79), Prasanth L combines clinical
+            hospital engineering with embedded IoT hardware and data analytics.
+          </p>
+          <p class="story-paragraph">
+            Trained across ICU, Operation Theatre, Radiology, Cardiology,
+            Oncology, Emergency, and Neonatal Care at KMCH Hospital and K.R.
+            Hospital — alongside rapid 3D-printed biomedical prototyping at
+            Medsby Bioengineering &amp; Solutions — he develops practical
+            healthcare instrumentation, ESP32 sensor systems, and Excel
+            analytical dashboards.
+          </p>
+        </div>
+
+        <div class="story-divider-bar" aria-hidden="true">
+          <span class="story-divider-glow"></span>
+        </div>
+
+        <div class="story-stats-grid reveal">
+          <div class="story-stat-box">
+            <span class="story-stat-val">7.79</span>
+            <span class="story-stat-title">B.E. CGPA</span>
+            <span class="story-stat-sub">Dr. NGP Institute of Technology</span>
+          </div>
+          <div class="story-stat-box">
+            <span class="story-stat-val">03</span>
+            <span class="story-stat-title">CLINICAL &amp; INDUSTRY</span>
+            <span class="story-stat-sub">KMCH, K.R. Hospital &amp; Medsby</span>
+          </div>
+          <div class="story-stat-box">
+            <span class="story-stat-val">05</span>
+            <span class="story-stat-title">PROJECTS BUILT</span>
+            <span class="story-stat-sub">ESP32 Healthcare IoT &amp; Excel BI</span>
+          </div>
+          <div class="story-stat-box">
+            <span class="story-stat-val">06</span>
+            <span class="story-stat-title">CERTIFICATIONS</span>
+            <span class="story-stat-sub">NPTEL, IIT Bombay, MATLAB &amp; AI</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="story-bottom-bar reveal">
+        <span>Coimbatore, Tamil Nadu</span>
+        <span>Medical Devices · IoT · Clinical Engineering · Data Analytics</span>
+      </div>
+    </section>
+
+    <!-- SECTION 6: 4-COLUMN CORE CAPABILITIES -->
+    <section class="section capabilities-section" id="capabilities">
+      <div class="capabilities-grid reveal">
+        <div class="capability-item">
+          <span class="capability-kicker">01 · CLINICAL ENGINEERING</span>
+          <h3 class="capability-title">Hospital Equipment &amp; Safety</h3>
+          <p class="capability-desc">
+            Installation, calibration, troubleshooting, and preventive
+            maintenance across ICU, OT, Radiology, Cardiology, Oncology &amp;
+            Neonatal Care.
+          </p>
+        </div>
+
+        <div class="capability-item">
+          <span class="capability-kicker">02 · IOT HEALTHCARE</span>
+          <h3 class="capability-title">ESP32 &amp; Sensor Systems</h3>
+          <p class="capability-desc">
+            Wireless physiological monitoring, smart rehabilitation gloves, and
+            portable multiparameter pH &amp; turbidity water safety kits.
+          </p>
+        </div>
+
+        <div class="capability-item">
+          <span class="capability-kicker">03 · PRODUCT PROTOTYPING</span>
+          <h3 class="capability-title">Device Design &amp; 3D Printing</h3>
+          <p class="capability-desc">
+            Multidisciplinary biomedical product development, rapid prototyping
+            via 3D printing, prototype validation, and technical documentation.
+          </p>
+        </div>
+
+        <div class="capability-item">
+          <span class="capability-kicker">04 · DATA ANALYTICS</span>
+          <h3 class="capability-title">Excel BI, Python &amp; SQL</h3>
+          <p class="capability-desc">
+            Interactive Pivot Dashboards, KPI Cards, Slicers, Data Cleaning, and
+            MATLAB analysis for healthcare and business insights.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7: FINAL CONTACT & FOOTER -->
+    <footer class="section contact-section" id="contact">
+      <div class="contact-grid">
+        <div class="contact-left reveal">
+          <h2 class="contact-heading">
+            LET'S WORK<br />
+            TOGETHER
+            <svg class="sparkle-icon heading-sparkle" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 1L14.5 9.5L23 12L14.5 14.5L12 23L9.5 14.5L1 12L9.5 9.5L12 1Z" />
+            </svg>
+          </h2>
+          <p class="contact-desc">
+            Open for biomedical engineering internships, clinical engineering
+            roles, IoT healthcare prototypes, and data analytics collaborations.
+          </p>
+          <a href="mailto:prasanthlakshmanan48@gmail.com" class="freelance-cta">
+            <span class="cta-circle" aria-hidden="true">&rarr;</span>
+            <span>GET IN TOUCH</span>
+          </a>
+
+          <nav class="footer-quick-nav" aria-label="Footer navigation">
+            <a href="#cover">Cover</a>
+            <a href="#hero">Overview</a>
+            <a href="projects.html">Projects</a>
+            <a href="#about">Experience</a>
+            <a href="#story-stats">Story</a>
+          </nav>
+        </div>
+
+        <ul class="contact-list reveal">
+          <li>
+            <a href="mailto:prasanthlakshmanan48@gmail.com" class="contact-row">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <rect x="3" y="5" width="18" height="14" rx="2" />
+                  <path d="M3 7l9 6 9-6" />
+                </svg>
+              </span>
+              <span>prasanthlakshmanan48@gmail.com</span>
+            </a>
+          </li>
+          <li>
+            <a href="tel:9626867756" class="contact-row">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M6.5 4h3l1.5 4-2 1.5a11 11 0 0 0 5.5 5.5L16 13l4 1.5v3a2 2 0 0 1-2.2 2A15.5 15.5 0 0 1 4.5 6.2 2 2 0 0 1 6.5 4z" />
+                </svg>
+              </span>
+              <span>9626867756</span>
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.linkedin.com/in/prasanth-lakshmanan-4392b432a"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-row"
+            >
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <rect x="3" y="3" width="18" height="18" rx="3" />
+                  <path d="M8 11v5M8 8v.01M12 16v-5m0 2a2.5 2.5 0 0 1 5 0v3" />
+                </svg>
+              </span>
+              <span>linkedin.com/in/prasanth-lakshmanan-4392b432a</span>
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://github.com/prasanthlakshmanan48-creator"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-row"
+            >
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21" />
+                </svg>
+              </span>
+              <span>github.com/prasanthlakshmanan48-creator</span>
+            </a>
+          </li>
+          <li>
+            <div class="contact-row">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 1 1 13 0c0 5.4-6.5 11-6.5 11z" />
+                  <circle cx="12" cy="10" r="2.2" />
+                </svg>
+              </span>
+              <span>Coimbatore, Tamil Nadu</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <p class="site-copyright reveal">
+        Copyright<strong>2026</strong> | Created by. <em>Prasanth L</em>
+      </p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
