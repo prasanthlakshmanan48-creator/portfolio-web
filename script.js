@@ -226,6 +226,53 @@
     if (nextBtn) nextBtn.addEventListener("click", () => setActive(activeIndex + 1));
   }
 
+  function initCertificateModal() {
+    const modal = document.getElementById("cert-modal");
+    const modalImg = document.getElementById("cert-modal-img");
+    const modalTitle = document.getElementById("cert-modal-title");
+    const triggers = document.querySelectorAll(".cert-trigger");
+    if (!modal || !modalImg || !modalTitle || !triggers.length) return;
+
+    let lastTrigger = null;
+
+    const closeModal = () => {
+      modal.hidden = true;
+      modalImg.removeAttribute("src");
+      modalImg.alt = "";
+      document.body.style.overflow = "";
+      if (lastTrigger) {
+        lastTrigger.focus();
+        lastTrigger = null;
+      }
+    };
+
+    const openModal = (trigger) => {
+      const src = trigger.getAttribute("data-cert-src");
+      const title = trigger.getAttribute("data-cert-title") || "Certificate";
+      if (!src) return;
+      lastTrigger = trigger;
+      modalTitle.textContent = title;
+      modalImg.src = src;
+      modalImg.alt = title;
+      modal.hidden = false;
+      document.body.style.overflow = "hidden";
+    };
+
+    triggers.forEach((btn) => {
+      btn.addEventListener("click", () => openModal(btn));
+    });
+
+    modal.querySelectorAll("[data-cert-close]").forEach((el) => {
+      el.addEventListener("click", closeModal);
+    });
+
+    window.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && !modal.hidden) {
+        closeModal();
+      }
+    });
+  }
+
   function animate(now) {
     const dt = Math.min(0.05, (now - lastTimestamp) / 1000);
     lastTimestamp = now;
@@ -253,6 +300,7 @@
   window.addEventListener("scroll", updateTargetFromScroll, { passive: true });
   initSectionReveals();
   initPillarShowcase();
+  initCertificateModal();
   updateTargetFromScroll();
 
   if (canvas && ctx) {

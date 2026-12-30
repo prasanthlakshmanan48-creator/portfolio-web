@@ -388,12 +388,62 @@
           <div class="quote-mark" aria-hidden="true">&ldquo;</div>
           <h3 class="subsection-label cert-heading">CERTIFICATES</h3>
           <ul class="cert-list">
-            <li>NPTEL – Nanobiophotonics: Touching Our Daily Life</li>
+            <li>
+              <button
+                type="button"
+                class="cert-trigger"
+                data-cert-src="certificates/nptel-nanobiophotonics.jpg"
+                data-cert-title="NPTEL – Nanobiophotonics: Touching Our Daily Life"
+              >
+                <span>NPTEL – Nanobiophotonics: Touching Our Daily Life</span>
+                <span class="cert-view-badge">VIEW &nearr;</span>
+              </button>
+            </li>
             <li>MATLAB Onramp Certification</li>
-            <li>Biopython Training – IIT Bombay</li>
-            <li>Hospital Training – K.R. Hospital</li>
-            <li>Internship Training – Medsby Bioengineering &amp; Solutions</li>
-            <li>be10x-AI Tools Workshop</li>
+            <li>
+              <button
+                type="button"
+                class="cert-trigger"
+                data-cert-src="certificates/biopython-iit-bombay.jpg"
+                data-cert-title="Biopython Training – IIT Bombay"
+              >
+                <span>Biopython Training – IIT Bombay</span>
+                <span class="cert-view-badge">VIEW &nearr;</span>
+              </button>
+            </li>
+            <li>
+              <button
+                type="button"
+                class="cert-trigger"
+                data-cert-src="certificates/kr-hospital-training.jpg"
+                data-cert-title="Hospital Training – K.R. Hospital"
+              >
+                <span>Hospital Training – K.R. Hospital</span>
+                <span class="cert-view-badge">VIEW &nearr;</span>
+              </button>
+            </li>
+            <li>
+              <button
+                type="button"
+                class="cert-trigger"
+                data-cert-src="certificates/medsby-internship.jpg"
+                data-cert-title="Internship Training – Medsby Bioengineering &amp; Solutions"
+              >
+                <span>Internship Training – Medsby Bioengineering &amp; Solutions</span>
+                <span class="cert-view-badge">VIEW &nearr;</span>
+              </button>
+            </li>
+            <li>
+              <button
+                type="button"
+                class="cert-trigger"
+                data-cert-src="certificates/be10x-ai-tools.jpg"
+                data-cert-title="be10x-AI Tools Workshop"
+              >
+                <span>be10x-AI Tools Workshop</span>
+                <span class="cert-view-badge">VIEW &nearr;</span>
+              </button>
+            </li>
           </ul>
           <p class="quote-signature">Prasanth L</p>
           <div class="quote-footer">
@@ -701,6 +751,20 @@
       </p>
     </footer>
   </main>
+
+  <!-- Certificate Preview Modal -->
+  <div class="cert-modal" id="cert-modal" role="dialog" aria-modal="true" aria-labelledby="cert-modal-title" hidden>
+    <div class="cert-modal-backdrop" data-cert-close></div>
+    <div class="cert-modal-dialog">
+      <div class="cert-modal-header">
+        <h3 class="cert-modal-title" id="cert-modal-title"></h3>
+        <button type="button" class="cert-modal-close" aria-label="Close certificate preview" data-cert-close>&times;</button>
+      </div>
+      <div class="cert-modal-body">
+        <img src="" alt="" id="cert-modal-img" />
+      </div>
+    </div>
+  </div>
 
   <script src="script.js"></script>
 </body>
